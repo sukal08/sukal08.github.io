@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Fiverr Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    padding:80px 20px;
+    text-align:center;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:20px;
+    opacity:0.9;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:12px 30px;
+    background:#1dbf73;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#17a864;
+}
+
+section{
+    padding:60px 10%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:40px;
+    font-size:32px;
+    color:#2c5364;
+}
+
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+    text-align:center;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#1dbf73;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+}
+
+.project{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+.project img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.project-content{
+    padding:20px;
+}
+
+footer{
+    background:#2c5364;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Your Name</h1>
+    <p>Professional Web Designer & Developer</p>
+    <a href="#contact" class="btn">Hire Me on Fiverr</a>
+</header>
+
+<section>
+    <h2 class="section-title">My Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Website Design</h3>
+            <p>Modern, responsive and user-friendly website design.</p>
+        </div>
+        <div class="card">
+            <h3>Landing Page</h3>
+            <p>High-converting landing pages for businesses.</p>
+        </div>
+        <div class="card">
+            <h3>Bug Fixing</h3>
+            <p>Fix HTML, CSS, JavaScript issues professionally.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">My Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <div class="project-content">
+                <h3>Business Website</h3>
+                <p>Fully responsive company website design.</p>
+            </div>
+        </div>
+        <div class="project">
+            <img src="https://via.placeholder.com/400x200" alt="">
+            <div class="project-content">
+                <h3>Ecommerce Store</h3>
+                <p>Modern online store with clean UI.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div style="text-align:center;">
+        <p>Email: your@email.com</p>
+        <p>Fiverr: https://www.fiverr.com/yourusername</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Your Name | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
